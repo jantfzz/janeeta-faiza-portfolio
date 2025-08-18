@@ -41,7 +41,7 @@ A sophisticated, professional portfolio website for Janeeta Faiza - Bio-Agricult
 - Professional metrics with animated counters
 
 #### 🛠 Skills Section
-- **Infinite scrolling technology stack** (rozan.id inspired)
+- **Infinite scrolling technology stack** 
 - 4 rows moving in different directions at varying speeds
 - Interactive skill cards with proficiency animations
 - Category-based filtering system
